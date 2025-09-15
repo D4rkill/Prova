@@ -1,0 +1,27 @@
+<h1>Apólice</h1>
+
+<label>Nome do Segurado: </label> <br>
+<input type="text">
+<br> <br>
+
+<label>Idade: </label> <br>
+<input [(ngModel)]="idade" type="number">
+<br> <br>
+
+<label>Sexo: </label> <br>
+<select [(ngModel)]="sexo">
+    <option value="" selected>Selecione uma opção</option>
+    <option value="m">Masculino</option>
+    <option value="f">Feminino</option>
+</select>
+<br><br>
+
+<label>Valor: </label> <br>
+<input [(ngModel)]="valor" type="number">
+<br><br>
+
+<label>Apólice: </label> <br>
+<input [(ngModel)]="resultado" type="number" readonly>
+<br><br>
+
+<button (click)="calcular()">Calcular Apólice</button>

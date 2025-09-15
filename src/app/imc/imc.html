@@ -1,0 +1,15 @@
+<h1>IMC</h1>
+
+<label>Quilos: </label> <br>
+<input [(ngModel)]="quilos" type="number">
+<br> <br>
+
+<label>Altura: </label> <br>
+<input [(ngModel)]="altura" type="number">
+<br> <br>
+
+<label>IMC: </label> <br>
+<input [(ngModel)]="resultado" type="number" readonly>
+<br><br>
+
+<button (click)="calcular()">Calcular IMC</button>
